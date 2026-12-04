@@ -1,3 +1,41 @@
+:lock: **Important Notice**
+
+Starting with **Container Storage Module (CSM) 1.19**, the official GitHub repository is the [container-storage-modules](https://github.com/dell/container-storage-modules). The existing standalone GitHub repositories will be deprecated beginning with **CSM 1.21**.
+
+| Current repo location | Monorepo location |
+|----------------------|-------------------|
+| [csmlog](https://github.com/dell/csmlog) | `src/csmlog` |
+| [csm-metrics-common](https://github.com/dell/csm-metrics-common) | `src/csm-metrics-common` |
+| [csm-dr](https://github.com/dell/csm-dr) | `src/csm-dr` |
+| [goscaleio](https://github.com/dell/goscaleio) | `src/goscaleio` |
+| [gopowermax](https://github.com/dell/gopowermax) | `src/gopowermax` |
+| [gopowerscale](https://github.com/dell/gopowerscale) | `src/gopowerscale` |
+| [gopowerstore](https://github.com/dell/gopowerstore) | `src/gopowerstore` |
+| [gounity](https://github.com/dell/gounity) | `src/gounity` |
+| [goobjectscale](https://github.com/dell/goobjectscale) | `src/goobjectscale` |
+| [gobrick](https://github.com/dell/gobrick) | `src/gobrick` |
+| [gofsutil](https://github.com/dell/gofsutil) | `src/gofsutil` |
+| [gocsi](https://github.com/dell/gocsi) | `src/gocsi` |
+| [goiscsi](https://github.com/dell/goiscsi) | `src/goiscsi` |
+| [gonvme](https://github.com/dell/gonvme) | `src/gonvme` |
+| [csi-powerflex](https://github.com/dell/csi-powerflex) | `src/csi-powerflex` |
+| [csi-powermax](https://github.com/dell/csi-powermax) | `src/csi-powermax` |
+| [csi-powerscale](https://github.com/dell/csi-powerscale) | `src/csi-powerscale` |
+| [csi-powerstore](https://github.com/dell/csi-powerstore) | `src/csi-powerstore` |
+| [csi-unity](https://github.com/dell/csi-unity) | `src/csi-unity` |
+| [cosi](https://github.com/dell/cosi) | `src/cosi` |
+| [csm](https://github.com/dell/csm) | `src/csm` |
+| [karavi-observability](https://github.com/dell/karavi-observability) | `src/karavi-observability` |
+| [karavi-metrics-powerflex](https://github.com/dell/karavi-metrics-powerflex) | `src/karavi-metrics-powerflex` |
+| [csm-metrics-powermax](https://github.com/dell/csm-metrics-powermax) | `src/csm-metrics-powermax` |
+| [csm-metrics-powerstore](https://github.com/dell/csm-metrics-powerstore) | `src/csm-metrics-powerstore` |
+| [csm-metrics-powerscale](https://github.com/dell/csm-metrics-powerscale) | `src/csm-metrics-powerscale` |
+| [karavi-resiliency](https://github.com/dell/karavi-resiliency) | `src/karavi-resiliency` |
+| [csm-replication](https://github.com/dell/csm-replication) | `src/csm-replication` |
+| [csm-operator](https://github.com/dell/csm-operator) | `src/csm-operator` |
+| [dell-csi-extensions](https://github.com/dell/dell-csi-extensions) | `src/dell-csi-extensions` |
+| [csi-metadata-retriever](https://github.com/dell/csi-metadata-retriever) | `src/csi-metadata-retriever` |
+
 <!--
 Copyright (c) 2021-2026 Dell Inc., or its subsidiaries. All Rights Reserved.
 

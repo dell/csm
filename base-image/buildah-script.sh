@@ -39,6 +39,23 @@ if [ ${DNF_EXIT_CODE} -ne 0 ]; then
   exit 1
 fi
 
+# Try to update packages
+dnf upgrade \
+  --installroot $micromount \
+  --releasever=9 \
+  --nodocs \
+  --setopt install_weak_deps=false \
+  --setopt=reposdir=/etc/yum.repos.d/ \
+  --assumeyes
+DNF_EXIT_CODE=$?
+if [ ${DNF_EXIT_CODE} -ne 0 ]; then
+  echo "ERROR: dnf upgrade failed with exit code ${DNF_EXIT_CODE}"
+  buildah umount $microcontainer
+  buildah rm $microcontainer
+  exit 1
+fi
+
+
 # Remove packages that pull in libbrotli through dependency chain:
 # systemd → policycoreutils → rpm → curl → libbrotli
 # These are not needed in the base image.
@@ -46,6 +63,13 @@ dnf remove \
   --installroot $micromount \
   --assumeyes \
   policycoreutils rpm curl libbrotli
+DNF_EXIT_CODE=$?
+if [ ${DNF_EXIT_CODE} -ne 0 ]; then
+  echo "ERROR: dnf remove failed with exit code ${DNF_EXIT_CODE} for packages: policycoreutils rpm curl libbrotli"
+  buildah umount $microcontainer
+  buildah rm $microcontainer
+  exit 1
+fi
 
 dnf clean all \
   --installroot $micromount
