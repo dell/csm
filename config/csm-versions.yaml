@@ -3,29 +3,29 @@
 # <product> : <version>
 
 # CSM program version
-csm-version: v1.18.3
+csm-version: v1.19.0
 # CSM Operator version
-csm-operator: v1.13.3
+csm-operator: v1.14.0
 # Umbrella container-storage-modules helm chart version
-csm-helm-chart: 1.11.3
+csm-helm-chart: 1.12.0
 # Driver versions
-csi-powerscale: v2.18.2
-csi-powerstore: v2.18.2
-csi-powermax: v2.18.3
-csi-vxflexos: v2.18.1
-csi-unity: v2.18.1
-csi-lightningfs: v1.1.1
-cosi: v1.2.1
+csi-powerscale: v2.19.0
+csi-powerstore: v2.19.0
+csi-powermax: v2.19.0
+csi-vxflexos: v2.19.0
+csi-unity: v2.19.0
+csi-lightningfs: v1.2.0
+cosi: v1.3.0
 # Module versions
-csm-replication: v1.16.1
-karavi-resiliency: v1.17.1
-csm-authorization: v2.6.2
-csireverseproxy: v2.17.2
-karavi-observability: v1.16.1
-karavi-metrics-powerflex: v1.16.1
-csm-metrics-powerstore: v1.16.1
-csm-metrics-powerscale: v1.13.1
-csm-metrics-powermax: v1.11.1
+csm-replication: v1.17.0
+karavi-resiliency: v1.18.0
+csm-authorization: v2.7.0
+csireverseproxy: v2.18.0
+karavi-observability: v1.17.0
+karavi-metrics-powerflex: v1.17.0
+csm-metrics-powerstore: v1.17.0
+csm-metrics-powerscale: v1.14.0
+csm-metrics-powermax: v1.12.0
 csm-disaster-recovery: v1.2.1
 # Tools
 dellctl: v1.18.3
@@ -35,8 +35,6 @@ opentelemetry-collector: 0.160.0
 nginx-unprivileged: 1.31.8
 grafana: 11.5.2
 prometheus: v2.34.0
-openpolicyagent-opa: 0.70.0
-openpolicyagent-kube-mgmt: 11.0.14
 redis: 8.10.1-alpine
 # CSI Sidecar versions
 csi-resizer: v2.2.1
@@ -46,4 +44,4 @@ csi-attacher: v4.13.0
 csi-external-health-monitor-controller: v0.18.0
 csi-snapshotter: v8.6.0
 csi-addons: v0.15.0
-csi-metadata-retriever: v1.15.1
+csi-metadata-retriever: v1.16.0
