@@ -1,11 +1,12 @@
 # This file maintains the latest versions for all the CSM products in the given release
 # The format is as follows:
 # <product> : <version>
+# Versions are intentionally unchanged for the CSM v1.19.1 operator re-release (golang.org/x/net CVE-2026-97044 fix, #1300).
 
 # CSM program version
-csm-version: v1.19.0
+csm-version: v1.19.1
 # CSM Operator version
-csm-operator: v1.14.0
+csm-operator: v1.14.1
 # Umbrella container-storage-modules helm chart version
 csm-helm-chart: 1.12.0
 # Driver versions
@@ -32,7 +33,7 @@ dellctl: v1.18.3
 repctl: v1.16.1
 # Third Party Libraries referred in CSM
 opentelemetry-collector: 0.160.0
-nginx-unprivileged: 1.31.8
+nginx-unprivileged: 1.31.10
 grafana: 11.5.2
 prometheus: v2.34.0
 redis: 8.10.1-alpine
